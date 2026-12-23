@@ -1,5 +1,5 @@
 colorama
-datasets==2.21.0
+datasets==5.0.1
 fpdf==1.7.2
 langchain==0.2.16
 langchain-community==0.2.16
