@@ -3,7 +3,7 @@ datasets==2.21.0
 fpdf==1.7.2
 langchain==0.2.16
 langchain-community==0.2.16
-langchain-openai==0.1.23
+langchain-openai==1.1.14
 langchain-experimental==0.0.65
 neo4j==5.24.0
 python-dotenv==1.0.1
